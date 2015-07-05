@@ -119,11 +119,46 @@ class PostController extends Controller
 
 ```
 
-Also Syndra is very handy when it comes to the `AuthController`:
+Also Syndra is very handy when it comes to the `AuthController`. I'll show you a ˙postLogin` method for JWT authentication:
 
 ```php
+public function postLogin(Request $request)
+    {
+        try
+        {
+            $this->validate($request, [
+                'email' => 'required|email|max:255', 'password' => 'required',
+            ]);
+        }
+        catch (HttpResponseException $e)
+        {
+            return $this->syndra->respondValidationError('validation_error');
+        }
 
+        $credentials = $this->getCredentials($request);
+
+        try
+        {
+            // attempt to verify the credentials and create a token for the user
+            if ( ! $token = JWTAuth::attempt($credentials))
+            {
+                return $this->syndra->respondUnauthorized('invalid_credentials');
+            }
+        }
+        catch (JWTException $e)
+        {
+            // something went wrong whilst attempting to encode the token
+            return $this->syndra->respondInternalError('could_not_create_token');
+        }
+
+        // all good so return the token
+        return $this->syndra->respond(compact('token'));
+    }
 ```
+
+I hope that these little examples have shown you how Syndra can be used to decrease the time needed to build an API. I am using Syndra everywhere because it is so much faster and predictable. Did I mention that it has 100% code coverage and that you can set the status code and headers manually if needed :)
+
+Let's move on to the API and all that Syndra can do!
 
 ## API
 
