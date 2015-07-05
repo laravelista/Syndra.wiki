@@ -8,7 +8,9 @@ This is useful for `index` and `show` method. Use this when you want to return c
 
 #### `respondWithMessage($message)`
 
-Use this for responding with messages. This returns a predefined *message* JSON template which contains the message and the status code. **The default status code if none is set, is 200.**
+Use this for responding with messages. This returns a predefined *message* JSON template which contains the message and the status code. 
+
+**The default status code is *200*.**
 
 Use `setStatusCode($statusCode)->respondWithMessage($message)` to set a custom status code with a message.
 
@@ -16,7 +18,7 @@ Use `setStatusCode($statusCode)->respondWithMessage($message)` to set a custom s
 
 Use this for responding with error messages. This returns a predefined *error* JSON template which contains the message and the status code wrapped in *error*.
 
-**The default status code if none is set, is 200.**
+**The default status code is *200*.**
 
 Use `setStatusCode($statusCode)->respondWithError($message)` to set a custom status code with a message.
 
