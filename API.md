@@ -4,15 +4,21 @@ There are two way of working with Syndra. As a facade `Syndra::respond([])` or a
 
 #### `respond($data)`
 
-Responds with JSON, status code and headers.
+This is useful for `index` and `show` method. Use this when you want to return custom JSON output like the one you get from [Fractal](http://fractal.thephpleague.com/).
 
 #### `respondWithMessage($message)`
 
-Use this for responding with messages.
+Use this for responding with messages. This returns a predefined *message* JSON template which contains the message and the status code. **The default status code if none is set, is 200.**
+
+Use `setStatusCode($statusCode)->respondWithMessage($message)` to set a custom status code with a message.
 
 #### `respondWithError($message)`
 
-Use this for responding with error messages.
+Use this for responding with error messages. This returns a predefined *error* JSON template which contains the message and the status code wrapped in *error*.
+
+**The default status code if none is set, is 200.**
+
+Use `setStatusCode($statusCode)->respondWithError($message)` to set a custom status code with a message.
 
 #### `respondOk($message)`
 
@@ -61,7 +67,7 @@ Syndra::setStatusCode(200)->respond([]);
 This method can be chained (combined) with other methods. 
 
 ```
-Syndra::setHeaders([])->respond([]);
+Syndra::setHeaders([])->respondWithMessage('Hello World!');
 ```
 
 #### `setHeaders($headers)`
