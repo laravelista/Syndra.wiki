@@ -17,5 +17,6 @@ You are probably interested in what this package can do:
 # Documentation
 
 - [Preface](./Preface)
+- [Installation](./Installation)
 - [Usage](./Usage)
 - [API](./API)
