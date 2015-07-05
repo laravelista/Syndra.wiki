@@ -54,20 +54,20 @@ Use this when the user needs to be authorized to do something **(401)**.
 
 ## Manipulating the status code
 
+#### `setStatusCode($statusCode)`
+
 This method can be chained (combined) with other methods. 
 
 ```
 Syndra::setStatusCode(200)->respond([]);
 ```
 
-#### `setStatusCode($statusCode)`
-
 ## Manipulating headers
+
+#### `setHeaders(array $headers)`
 
 This method can be chained (combined) with other methods. 
 
 ```
 Syndra::setHeaders([])->respondWithMessage('Hello World!');
 ```
-
-#### `setHeaders($headers)`
