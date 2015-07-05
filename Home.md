@@ -1,3 +1,9 @@
 # Documentation
 
-Welcome to the Syndra wiki!
+## Usage
+
+Coming soon...
+
+## API
+
+Coming soon...
