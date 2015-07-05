@@ -16,35 +16,35 @@ Use this for responding with error messages.
 
 #### `respondOk($message)`
 
-Use this to respond with a message (200).
+Use this to respond with a message **(200)**.
 
 #### `respondCreated($message)`
 
-Use this when a resource has been created (201).
+Use this when a resource has been created **(201)**.
 
 #### `respondUpdated($message)`
 
-Use this when a resource has been updated (202).
+Use this when a resource has been updated **(202)**.
 
 #### `respondNotFound($message)`
 
-Use this when a resource is not found (404).
+Use this when a resource is not found **(404)**.
 
 #### `respondInternalError($message)`
 
-Use this for general server errors (500).
+Use this for general server errors **(500)**.
 
 #### `respondValidationError($message)`
 
-Use this when the validation fails (422).
+Use this when the validation fails **(422)**.
 
 #### `respondForbidden($message)`
 
-Use this when the user does not have permission to do something (403).
+Use this when the user does not have permission to do something **(403)**.
 
 #### `respondUnauthorized($message)`
 
-Use this when the user needs to be authorized to do something.
+Use this when the user needs to be authorized to do something **(401)**.
 
 ## Manipulating the status code
 
