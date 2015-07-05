@@ -1,5 +1,8 @@
 # Documentation
 
+- [Usage](./Usage)
+- [API](./API)
+
 ## Usage
 
 So far I have identified three use cases:
