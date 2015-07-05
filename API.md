@@ -2,7 +2,7 @@ There are two way of working with Syndra. As a facade `Syndra::respond([])` or a
 
 ## Common responses
 
-#### `respond($data)`
+#### `respond(array $data)`
 
 This is useful for `index` and `show` method. Use this when you want to return custom JSON output like the one you get from [Fractal](http://fractal.thephpleague.com/).
 
