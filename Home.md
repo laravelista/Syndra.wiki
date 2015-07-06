@@ -14,7 +14,7 @@ You are probably interested in what this package can do:
  - It has 100% code coverage with PHPUnit
  - It comes Laravel 5.1 ready and with a Facade `Syndra` for easy use
 
-# Documentation
+## Documentation
 
 - [Preface](./Preface)
 - [Installation](./Installation)
