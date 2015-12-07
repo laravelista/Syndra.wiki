@@ -34,27 +34,27 @@ Use this when a resource has been created **(201)**.
 
 Use this when a resource has been updated **(202)**.
 
-#### `respondNotFound($message)`
+#### `respondUnauthorized($message)`
 
-Use this when a resource is not found **(404)**.
-
-#### `respondInternalError($message)`
-
-Use this for general server errors **(500)**.
-
-#### `respondValidationError($message)`
-
-Use this when the validation fails **(422)**.
+Use this when the user needs to be authorized to do something **(401)**.
 
 #### `respondForbidden($message)`
 
 Use this when the user does not have permission to do something **(403)**.
 
-#### `respondUnauthorized($message)`
+#### `respondNotFound($message)`
 
-Use this when the user needs to be authorized to do something **(401)**.
+Use this when a resource is not found **(404)**.
 
-#### `respondNotImplemented($message)
+#### `respondValidationError($message)`
+
+Use this when the validation fails **(422)**.
+
+#### `respondInternalError($message)`
+
+Use this for general server errors **(500)**.
+
+#### `respondNotImplemented($message)`
 
 Use this for HTTP not implemented errors **(501)**.
 
