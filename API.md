@@ -50,7 +50,7 @@ Use this when a resource is not found **(404)**.
 
 Use this when the validation fails **(422)**.
 
-#### `respondInternalError($message='Internal Error=')`
+#### `respondInternalError($message='Internal Error')`
 
 Use this for general server errors **(500)**.
 
