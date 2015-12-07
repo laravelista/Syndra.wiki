@@ -22,6 +22,8 @@ Use this for responding with error messages. This returns a predefined *error* J
 
 Use `setStatusCode($statusCode)->respondWithError($message)` to set a custom status code with a message.
 
+## HTTP Status Codes 2xx
+
 #### `respondOk($message='OK')`
 
 Use this to respond with a message **(200)**.
@@ -33,6 +35,8 @@ Use this when a resource has been created **(201)**.
 #### `respondUpdated($message='Updated')`
 
 Use this when a resource has been updated **(202)**.
+
+## HTTP Status Codes 4xx
 
 #### `respondUnauthorized($message='Unauthorized')`
 
@@ -49,6 +53,8 @@ Use this when a resource is not found **(404)**.
 #### `respondValidationError($message='Validation Error')`
 
 Use this when the validation fails **(422)**.
+
+## HTTP Status Codes 5xx
 
 #### `respondInternalError($message='Internal Error')`
 
