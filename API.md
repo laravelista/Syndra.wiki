@@ -54,6 +54,10 @@ Use this when the user does not have permission to do something **(403)**.
 
 Use this when the user needs to be authorized to do something **(401)**.
 
+#### `respondNotImplemented($message)
+
+Use this for HTTP not implemented errors **(501)**.
+
 ## Manipulating the status code
 
 #### `setStatusCode($statusCode)`
