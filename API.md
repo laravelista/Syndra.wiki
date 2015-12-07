@@ -6,7 +6,7 @@ There are two way of working with Syndra. As a facade `Syndra::respond([])` or a
 
 This is useful for `index` and `show` method. Use this when you want to return custom JSON output like the one you get from [Fractal](http://fractal.thephpleague.com/).
 
-#### `respondWithMessage($message)`
+#### `respondWithMessage($message='OK')`
 
 Use this for responding with messages. This returns a predefined *message* JSON template which contains the message and the status code. 
 
@@ -14,7 +14,7 @@ Use this for responding with messages. This returns a predefined *message* JSON 
 
 Use `setStatusCode($statusCode)->respondWithMessage($message)` to set a custom status code with a message.
 
-#### `respondWithError($message)`
+#### `respondWithError($message='Error')`
 
 Use this for responding with error messages. This returns a predefined *error* JSON template which contains the message and the status code wrapped in *error*.
 
@@ -22,39 +22,39 @@ Use this for responding with error messages. This returns a predefined *error* J
 
 Use `setStatusCode($statusCode)->respondWithError($message)` to set a custom status code with a message.
 
-#### `respondOk($message)`
+#### `respondOk($message='OK')`
 
 Use this to respond with a message **(200)**.
 
-#### `respondCreated($message)`
+#### `respondCreated($message='Created')`
 
 Use this when a resource has been created **(201)**.
 
-#### `respondUpdated($message)`
+#### `respondUpdated($message='Updated')`
 
 Use this when a resource has been updated **(202)**.
 
-#### `respondUnauthorized($message)`
+#### `respondUnauthorized($message='Unauthorized')`
 
 Use this when the user needs to be authorized to do something **(401)**.
 
-#### `respondForbidden($message)`
+#### `respondForbidden($message='Forbidden')`
 
 Use this when the user does not have permission to do something **(403)**.
 
-#### `respondNotFound($message)`
+#### `respondNotFound($message='Not Found')`
 
 Use this when a resource is not found **(404)**.
 
-#### `respondValidationError($message)`
+#### `respondValidationError($message='Validation Error')`
 
 Use this when the validation fails **(422)**.
 
-#### `respondInternalError($message)`
+#### `respondInternalError($message='Internal Error=')`
 
 Use this for general server errors **(500)**.
 
-#### `respondNotImplemented($message)`
+#### `respondNotImplemented($message='Not Implemented')`
 
 Use this for HTTP not implemented errors **(501)**.
 
