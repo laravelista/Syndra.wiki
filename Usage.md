@@ -28,20 +28,19 @@ Reference: [Laravel documenation - AJAX requests and validation](http://laravel.
 
 ### Handling exceptions and model not found
 
-We have covered validation errors with Syndra, but how about model not found errors or any type of errors your application can receive.
+We have covered validation errors with Syndra, but how about model not found errors.
 
-This is easily solved by placing some code in the `app/Exceptions/Handler.php`->`render` method:
+This is easily solved by placing this code in the `app/Exceptions/Handler.php`->`render` method:
 
 ```php
 public function render($request, Exception $e)
-    {
-        if ($e instanceof ModelNotFoundException)
-        {
-            return Syndra::respondNotFound('model_not_found');
-        }
-
-        return parent::render($request, $e);
+{
+    if ($e instanceof ModelNotFoundException) {
+        return \Syndra::respondNotFound();
     }
+
+    return parent::render($request, $e);
+}
 ```
 
 You can catch any type of exceptions here and return appropriate responses.
